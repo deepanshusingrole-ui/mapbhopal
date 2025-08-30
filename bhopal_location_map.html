@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6df6e919bb919287d82009407037e599 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6df6e919bb919287d82009407037e599" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6df6e919bb919287d82009407037e599 = L.map(
+                "map_6df6e919bb919287d82009407037e599",
+                {
+                    center: [23.2331, 77.4331],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3413901f648061f955ae473c9ba102b7 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_90a143492696bd09a8e4729d6aaed76a = L.marker(
+                [23.2331, 77.4331],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_53d6d1bb96acc004df57d8f6e23ca43d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_90a143492696bd09a8e4729d6aaed76a.setIcon(icon_53d6d1bb96acc004df57d8f6e23ca43d);
+        
+    
+        var popup_3f08f85c7f20338bcffa920e44adb43b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_81ffbc8f0e1a7aa11017741a887093f4 = $(`<div id="html_81ffbc8f0e1a7aa11017741a887093f4" style="width: 100.0%; height: 100.0%;">Fern Hotel Bhopal (Base)</div>`)[0];
+            popup_3f08f85c7f20338bcffa920e44adb43b.setContent(html_81ffbc8f0e1a7aa11017741a887093f4);
+        
+
+        marker_90a143492696bd09a8e4729d6aaed76a.bindPopup(popup_3f08f85c7f20338bcffa920e44adb43b)
+        ;
+
+        
+    
+    
+            marker_90a143492696bd09a8e4729d6aaed76a.bindTooltip(
+                `<div>
+                     Fern Hotel Bhopal (Base)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a6e1d60bc9e908f0ca50c33e5089cd98 = L.marker(
+                [23.226538, 77.401672],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_b7317d0476dfe2f9eb275286b558ae54 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a6e1d60bc9e908f0ca50c33e5089cd98.setIcon(icon_b7317d0476dfe2f9eb275286b558ae54);
+        
+    
+        var popup_0847c1055175a28a147b163453ef4427 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9fce3ebc7fe682e430672345159df52e = $(`<div id="html_9fce3ebc7fe682e430672345159df52e" style="width: 100.0%; height: 100.0%;">Tulsyan Jewellers (3.3 km)</div>`)[0];
+            popup_0847c1055175a28a147b163453ef4427.setContent(html_9fce3ebc7fe682e430672345159df52e);
+        
+
+        marker_a6e1d60bc9e908f0ca50c33e5089cd98.bindPopup(popup_0847c1055175a28a147b163453ef4427)
+        ;
+
+        
+    
+    
+            marker_a6e1d60bc9e908f0ca50c33e5089cd98.bindTooltip(
+                `<div>
+                     Tulsyan Jewellers
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_373f40b75c8f5b3cc4c86bd0431d867e = L.polyline(
+                [[23.2331, 77.4331], [23.226538, 77.401672]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_167f6ea5ac8d6955bce288cec3969832 = L.marker(
+                [23.229819, 77.417386],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_25704e9b14bc2a374a0c8a1c7ba827bf = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e3.3 km\u003c/div\u003e"});
+            marker_167f6ea5ac8d6955bce288cec3969832.setIcon(div_icon_25704e9b14bc2a374a0c8a1c7ba827bf);
+        
+    
+            var marker_49e8dbc2dd54262b929b4fe5c17b71f2 = L.marker(
+                [23.2591667, 77.3981389],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_171168b777757e68b2d70b6da3feac97 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_49e8dbc2dd54262b929b4fe5c17b71f2.setIcon(icon_171168b777757e68b2d70b6da3feac97);
+        
+    
+        var popup_5ea9ebf359a5d261e9df5df7b296861f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3945464c0ecdf8c206595b2eb165f83e = $(`<div id="html_3945464c0ecdf8c206595b2eb165f83e" style="width: 100.0%; height: 100.0%;">Naya Bazar (4.6 km)</div>`)[0];
+            popup_5ea9ebf359a5d261e9df5df7b296861f.setContent(html_3945464c0ecdf8c206595b2eb165f83e);
+        
+
+        marker_49e8dbc2dd54262b929b4fe5c17b71f2.bindPopup(popup_5ea9ebf359a5d261e9df5df7b296861f)
+        ;
+
+        
+    
+    
+            marker_49e8dbc2dd54262b929b4fe5c17b71f2.bindTooltip(
+                `<div>
+                     Naya Bazar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_8caa27e07f959b36da05c74459c823a0 = L.polyline(
+                [[23.2331, 77.4331], [23.2591667, 77.3981389]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_178ae7b3aafd920b645fdb546ad06ed3 = L.marker(
+                [23.24613335, 77.41561945000001],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_ab189c0db3992c0ae75911fc74a5e8cc = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e4.6 km\u003c/div\u003e"});
+            marker_178ae7b3aafd920b645fdb546ad06ed3.setIcon(div_icon_ab189c0db3992c0ae75911fc74a5e8cc);
+        
+    
+            var marker_df9c082949a3db02155935b7d84f714e = L.marker(
+                [23.2591667, 77.3981389],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_5eeb73c3d8dd4222946d31aee93d6588 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_df9c082949a3db02155935b7d84f714e.setIcon(icon_5eeb73c3d8dd4222946d31aee93d6588);
+        
+    
+        var popup_6402e8a01eb06bb83cca8979094bb9f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_278663692bbace9d6751ef12c0875618 = $(`<div id="html_278663692bbace9d6751ef12c0875618" style="width: 100.0%; height: 100.0%;">Bhabha University (4.6 km)</div>`)[0];
+            popup_6402e8a01eb06bb83cca8979094bb9f6.setContent(html_278663692bbace9d6751ef12c0875618);
+        
+
+        marker_df9c082949a3db02155935b7d84f714e.bindPopup(popup_6402e8a01eb06bb83cca8979094bb9f6)
+        ;
+
+        
+    
+    
+            marker_df9c082949a3db02155935b7d84f714e.bindTooltip(
+                `<div>
+                     Bhabha University
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_dcd0d1448b060a9e47b55b8e17bf25d4 = L.polyline(
+                [[23.2331, 77.4331], [23.2591667, 77.3981389]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_dde623908d841157aa328ee6332c5e38 = L.marker(
+                [23.24613335, 77.41561945000001],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_4ac42c95ebf7a935ec6a387281ada228 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e4.6 km\u003c/div\u003e"});
+            marker_dde623908d841157aa328ee6332c5e38.setIcon(div_icon_4ac42c95ebf7a935ec6a387281ada228);
+        
+    
+            var marker_8d49448453ce404351ebc80154453d85 = L.marker(
+                [22.763255, 77.711172],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_48e2cc0ad47952c0bc53e7bff0660762 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8d49448453ce404351ebc80154453d85.setIcon(icon_48e2cc0ad47952c0bc53e7bff0660762);
+        
+    
+        var popup_f3816603b874bdc084776c2e124f8a7f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_628c72a48f72f01018033093cc5caece = $(`<div id="html_628c72a48f72f01018033093cc5caece" style="width: 100.0%; height: 100.0%;">Grameen Bank (59.33 km)</div>`)[0];
+            popup_f3816603b874bdc084776c2e124f8a7f.setContent(html_628c72a48f72f01018033093cc5caece);
+        
+
+        marker_8d49448453ce404351ebc80154453d85.bindPopup(popup_f3816603b874bdc084776c2e124f8a7f)
+        ;
+
+        
+    
+    
+            marker_8d49448453ce404351ebc80154453d85.bindTooltip(
+                `<div>
+                     Grameen Bank
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_2c0fcf3fabc9499a591ba81e498e85a1 = L.polyline(
+                [[23.2331, 77.4331], [22.763255, 77.711172]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_38ab482f9fc4042adcb1eac8b1ce8431 = L.marker(
+                [22.9981775, 77.572136],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_d590213276bf1e57acf8000881c789e6 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e59.33 km\u003c/div\u003e"});
+            marker_38ab482f9fc4042adcb1eac8b1ce8431.setIcon(div_icon_d590213276bf1e57acf8000881c789e6);
+        
+    
+            var marker_89c4feafa01da92ffff1146a866738a5 = L.marker(
+                [23.267538, 77.371222],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_94678001c2eff8c07aa50605c9ebe2e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_89c4feafa01da92ffff1146a866738a5.setIcon(icon_94678001c2eff8c07aa50605c9ebe2e8);
+        
+    
+        var popup_d3ec959a984cd547ea2cc3b9f8f970a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_399130795c336171094df801cb3cbe0c = $(`<div id="html_399130795c336171094df801cb3cbe0c" style="width: 100.0%; height: 100.0%;">Panchayat (7.39 km)</div>`)[0];
+            popup_d3ec959a984cd547ea2cc3b9f8f970a2.setContent(html_399130795c336171094df801cb3cbe0c);
+        
+
+        marker_89c4feafa01da92ffff1146a866738a5.bindPopup(popup_d3ec959a984cd547ea2cc3b9f8f970a2)
+        ;
+
+        
+    
+    
+            marker_89c4feafa01da92ffff1146a866738a5.bindTooltip(
+                `<div>
+                     Panchayat
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_feac2bf17b6bdb5a2463c073854f150e = L.polyline(
+                [[23.2331, 77.4331], [23.267538, 77.371222]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_90b5f766f5be202de6fddaf8b6283ab1 = L.marker(
+                [23.250318999999998, 77.402161],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_71c870a5657c4d9bb7226f6a95b89103 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e7.39 km\u003c/div\u003e"});
+            marker_90b5f766f5be202de6fddaf8b6283ab1.setIcon(div_icon_71c870a5657c4d9bb7226f6a95b89103);
+        
+    
+            var marker_739031413a346980816342f174aab6f1 = L.marker(
+                [23.24328, 77.407145],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_7a9d66f0eed8635a5cb0b2f1f9ef0240 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_739031413a346980816342f174aab6f1.setIcon(icon_7a9d66f0eed8635a5cb0b2f1f9ef0240);
+        
+    
+        var popup_7f50df93a0d81eb11b933625cba16ccc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f386f90b0b5e79750b57e8ee39f80aa9 = $(`<div id="html_f386f90b0b5e79750b57e8ee39f80aa9" style="width: 100.0%; height: 100.0%;">Minto Hall (2.89 km)</div>`)[0];
+            popup_7f50df93a0d81eb11b933625cba16ccc.setContent(html_f386f90b0b5e79750b57e8ee39f80aa9);
+        
+
+        marker_739031413a346980816342f174aab6f1.bindPopup(popup_7f50df93a0d81eb11b933625cba16ccc)
+        ;
+
+        
+    
+    
+            marker_739031413a346980816342f174aab6f1.bindTooltip(
+                `<div>
+                     Minto Hall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_672113c4046ae8bfd9b086a31f0f3fd9 = L.polyline(
+                [[23.2331, 77.4331], [23.24328, 77.407145]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_9298da3b6a4043923db9d656fc8848d7 = L.marker(
+                [23.23819, 77.42012249999999],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_f2c9ffb2b9c86d5b42103e327a23e750 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e2.89 km\u003c/div\u003e"});
+            marker_9298da3b6a4043923db9d656fc8848d7.setIcon(div_icon_f2c9ffb2b9c86d5b42103e327a23e750);
+        
+    
+            var marker_46960e8f224f7db5bde895ab6c0bd6bf = L.marker(
+                [22.773878, 77.679917],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_9e18d766617502352e91da897b38153b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_46960e8f224f7db5bde895ab6c0bd6bf.setIcon(icon_9e18d766617502352e91da897b38153b);
+        
+    
+        var popup_927e8dc64c25d302b97136a2c72da536 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_07b22c874cff2b8532ebe1c94aede528 = $(`<div id="html_07b22c874cff2b8532ebe1c94aede528" style="width: 100.0%; height: 100.0%;">Chawla Mansion (56.8 km)</div>`)[0];
+            popup_927e8dc64c25d302b97136a2c72da536.setContent(html_07b22c874cff2b8532ebe1c94aede528);
+        
+
+        marker_46960e8f224f7db5bde895ab6c0bd6bf.bindPopup(popup_927e8dc64c25d302b97136a2c72da536)
+        ;
+
+        
+    
+    
+            marker_46960e8f224f7db5bde895ab6c0bd6bf.bindTooltip(
+                `<div>
+                     Chawla Mansion
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_6a2ba7c2b8fc83f52989e9fef53987f4 = L.polyline(
+                [[23.2331, 77.4331], [22.773878, 77.679917]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_e53e40be350dc68dfa5097cc15589b14 = L.marker(
+                [23.003489000000002, 77.5565085],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_4d66a75256c89c4e5d989c8e4069b77d = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e56.8 km\u003c/div\u003e"});
+            marker_e53e40be350dc68dfa5097cc15589b14.setIcon(div_icon_4d66a75256c89c4e5d989c8e4069b77d);
+        
+    
+            var marker_bea13223d8988393329e02a71f399a30 = L.marker(
+                [23.264797, 77.385872],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_df2f2bb543cda11b0a2c54e728c0c4d1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_bea13223d8988393329e02a71f399a30.setIcon(icon_df2f2bb543cda11b0a2c54e728c0c4d1);
+        
+    
+        var popup_0282478b5df0347295b5781997922f56 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e49ff4362105167e29e3b11e6691478e = $(`<div id="html_e49ff4362105167e29e3b11e6691478e" style="width: 100.0%; height: 100.0%;">Sikri House (5.97 km)</div>`)[0];
+            popup_0282478b5df0347295b5781997922f56.setContent(html_e49ff4362105167e29e3b11e6691478e);
+        
+
+        marker_bea13223d8988393329e02a71f399a30.bindPopup(popup_0282478b5df0347295b5781997922f56)
+        ;
+
+        
+    
+    
+            marker_bea13223d8988393329e02a71f399a30.bindTooltip(
+                `<div>
+                     Sikri House
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_9b987ed9915ac5498d39abe91c681200 = L.polyline(
+                [[23.2331, 77.4331], [23.264797, 77.385872]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_cce892eb290ae3598e52d27c36d80234 = L.marker(
+                [23.2489485, 77.409486],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_1f1529fc9d72e91b29cbc064c7a765fb = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e5.97 km\u003c/div\u003e"});
+            marker_cce892eb290ae3598e52d27c36d80234.setIcon(div_icon_1f1529fc9d72e91b29cbc064c7a765fb);
+        
+    
+            var marker_d270578f9a32c253c936fb62778a8e79 = L.marker(
+                [22.75763, 77.724533],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_9693a041ee5bbc138688cffa116634df = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d270578f9a32c253c936fb62778a8e79.setIcon(icon_9693a041ee5bbc138688cffa116634df);
+        
+    
+        var popup_71989b500cb0d2aeffeae499a0ca60a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d8d4014d43885a613873a904dc6cd060 = $(`<div id="html_d8d4014d43885a613873a904dc6cd060" style="width: 100.0%; height: 100.0%;">Neeta Murthy House (60.54 km)</div>`)[0];
+            popup_71989b500cb0d2aeffeae499a0ca60a2.setContent(html_d8d4014d43885a613873a904dc6cd060);
+        
+
+        marker_d270578f9a32c253c936fb62778a8e79.bindPopup(popup_71989b500cb0d2aeffeae499a0ca60a2)
+        ;
+
+        
+    
+    
+            marker_d270578f9a32c253c936fb62778a8e79.bindTooltip(
+                `<div>
+                     Neeta Murthy House
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_c5e0c4b9929d4260ac3e361c6ecf7413 = L.polyline(
+                [[23.2331, 77.4331], [22.75763, 77.724533]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_b867aac7a962c001ff93288d05e985b5 = L.marker(
+                [22.995365, 77.57881649999999],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_3f5d9087881680e8f2824d73b66c5c03 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e60.54 km\u003c/div\u003e"});
+            marker_b867aac7a962c001ff93288d05e985b5.setIcon(div_icon_3f5d9087881680e8f2824d73b66c5c03);
+        
+    
+            var marker_fc2a63338ffdec65c810f43de206433b = L.marker(
+                [23.267205, 77.368705],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_a717ba82d931bd02a6eb29ee6d6c1afe = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_fc2a63338ffdec65c810f43de206433b.setIcon(icon_a717ba82d931bd02a6eb29ee6d6c1afe);
+        
+    
+        var popup_cebfaf393cdb11f93ec3bf3aae504bba = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fe43d8d92527e46f6419038e99ee501c = $(`<div id="html_fe43d8d92527e46f6419038e99ee501c" style="width: 100.0%; height: 100.0%;">Noore-us-sabha (7.6 km)</div>`)[0];
+            popup_cebfaf393cdb11f93ec3bf3aae504bba.setContent(html_fe43d8d92527e46f6419038e99ee501c);
+        
+
+        marker_fc2a63338ffdec65c810f43de206433b.bindPopup(popup_cebfaf393cdb11f93ec3bf3aae504bba)
+        ;
+
+        
+    
+    
+            marker_fc2a63338ffdec65c810f43de206433b.bindTooltip(
+                `<div>
+                     Noore-us-sabha
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_b08b3b9f95114595e51b4ac5b63a58c0 = L.polyline(
+                [[23.2331, 77.4331], [23.267205, 77.368705]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_23e42d56b47369f844cd455a0e228bb4 = L.marker(
+                [23.2501525, 77.4009025],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_34211fdb8c667f8f5a2625da1eb72053 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e7.6 km\u003c/div\u003e"});
+            marker_23e42d56b47369f844cd455a0e228bb4.setIcon(div_icon_34211fdb8c667f8f5a2625da1eb72053);
+        
+    
+            var marker_b93f976f6f148d5d5048b26c8df0026f = L.marker(
+                [23.188945, 77.4338],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_39ff625ea64ba960065282202483481b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b93f976f6f148d5d5048b26c8df0026f.setIcon(icon_39ff625ea64ba960065282202483481b);
+        
+    
+        var popup_0a565f7d4d6fa6ea69635239c785dfef = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2f57525ea22687395fde2d2882e9d548 = $(`<div id="html_2f57525ea22687395fde2d2882e9d548" style="width: 100.0%; height: 100.0%;">Mall (4.89 km)</div>`)[0];
+            popup_0a565f7d4d6fa6ea69635239c785dfef.setContent(html_2f57525ea22687395fde2d2882e9d548);
+        
+
+        marker_b93f976f6f148d5d5048b26c8df0026f.bindPopup(popup_0a565f7d4d6fa6ea69635239c785dfef)
+        ;
+
+        
+    
+    
+            marker_b93f976f6f148d5d5048b26c8df0026f.bindTooltip(
+                `<div>
+                     Mall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_dec80a8406293dc397c166e9904e2e0c = L.polyline(
+                [[23.2331, 77.4331], [23.188945, 77.4338]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_a9af5d818a654c790783c59440e054a7 = L.marker(
+                [23.2110225, 77.43345],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_fcf07d734eb9da316d28d4ec10aae274 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e4.89 km\u003c/div\u003e"});
+            marker_a9af5d818a654c790783c59440e054a7.setIcon(div_icon_fcf07d734eb9da316d28d4ec10aae274);
+        
+    
+            var marker_945548c420e3a6c56262f65abc5f33f2 = L.marker(
+                [22.76092, 77.677467],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_52be7093d928fcfdbf8d37a45efb461b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_945548c420e3a6c56262f65abc5f33f2.setIcon(icon_52be7093d928fcfdbf8d37a45efb461b);
+        
+    
+        var popup_9458af5877789f216706f808c56c575a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_54a1dc869325afc251ea9402ab961220 = $(`<div id="html_54a1dc869325afc251ea9402ab961220" style="width: 100.0%; height: 100.0%;">Apsara Dhaba (57.98 km)</div>`)[0];
+            popup_9458af5877789f216706f808c56c575a.setContent(html_54a1dc869325afc251ea9402ab961220);
+        
+
+        marker_945548c420e3a6c56262f65abc5f33f2.bindPopup(popup_9458af5877789f216706f808c56c575a)
+        ;
+
+        
+    
+    
+            marker_945548c420e3a6c56262f65abc5f33f2.bindTooltip(
+                `<div>
+                     Apsara Dhaba
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_88888100d03036bfdcc3336ef6b1d8fb = L.polyline(
+                [[23.2331, 77.4331], [22.76092, 77.677467]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_5e5918051abf0f24f42cdaee4a13b58b = L.marker(
+                [22.99701, 77.5552835],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_6bd8ff1d44698018c6b2731678e08639 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e57.98 km\u003c/div\u003e"});
+            marker_5e5918051abf0f24f42cdaee4a13b58b.setIcon(div_icon_6bd8ff1d44698018c6b2731678e08639);
+        
+    
+            var marker_2ac0efb7689fbedc0831e45082056294 = L.marker(
+                [23.117753, 77.564362],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_6e1537786cdbdcc07021fe8ef2b244f1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2ac0efb7689fbedc0831e45082056294.setIcon(icon_6e1537786cdbdcc07021fe8ef2b244f1);
+        
+    
+        var popup_1399245c5f91ea65ff423859f574c1a8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c1aa16d3205ce26fd452480dc0ab9aa4 = $(`<div id="html_c1aa16d3205ce26fd452480dc0ab9aa4" style="width: 100.0%; height: 100.0%;">Sample Flat (18.54 km)</div>`)[0];
+            popup_1399245c5f91ea65ff423859f574c1a8.setContent(html_c1aa16d3205ce26fd452480dc0ab9aa4);
+        
+
+        marker_2ac0efb7689fbedc0831e45082056294.bindPopup(popup_1399245c5f91ea65ff423859f574c1a8)
+        ;
+
+        
+    
+    
+            marker_2ac0efb7689fbedc0831e45082056294.bindTooltip(
+                `<div>
+                     Sample Flat
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_3a3fb9fdbede184dc4f48ae1a7e823c7 = L.polyline(
+                [[23.2331, 77.4331], [23.117753, 77.564362]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_aed1137bcb6ffa9b161eabba72ece3bb = L.marker(
+                [23.1754265, 77.49873099999999],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_042621c0d7c3a767d36dd22849da2167 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e18.54 km\u003c/div\u003e"});
+            marker_aed1137bcb6ffa9b161eabba72ece3bb.setIcon(div_icon_042621c0d7c3a767d36dd22849da2167);
+        
+    
+            var marker_99dfbdc0f63cdfca7a36a74b78e2698f = L.marker(
+                [23.193322, 77.407013],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var icon_f5930306a314f7df9c5d8721f0a0d7e0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_99dfbdc0f63cdfca7a36a74b78e2698f.setIcon(icon_f5930306a314f7df9c5d8721f0a0d7e0);
+        
+    
+        var popup_b58e93cf67c6d70fb5fc1398884e8859 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_eb82eb39edc42d49461383060900bd93 = $(`<div id="html_eb82eb39edc42d49461383060900bd93" style="width: 100.0%; height: 100.0%;">Dam (5.15 km)</div>`)[0];
+            popup_b58e93cf67c6d70fb5fc1398884e8859.setContent(html_eb82eb39edc42d49461383060900bd93);
+        
+
+        marker_99dfbdc0f63cdfca7a36a74b78e2698f.bindPopup(popup_b58e93cf67c6d70fb5fc1398884e8859)
+        ;
+
+        
+    
+    
+            marker_99dfbdc0f63cdfca7a36a74b78e2698f.bindTooltip(
+                `<div>
+                     Dam
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_a44b1c86b75c37fe54554c0c5100b697 = L.polyline(
+                [[23.2331, 77.4331], [23.193322, 77.407013]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var marker_874e5d71086611b283c2dc06c9538443 = L.marker(
+                [23.213211, 77.4200565],
+                {}
+            ).addTo(map_6df6e919bb919287d82009407037e599);
+        
+    
+            var div_icon_04861c1b54b6ecfc6ed656025ba0d624 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 10pt; color: black\"\u003e5.15 km\u003c/div\u003e"});
+            marker_874e5d71086611b283c2dc06c9538443.setIcon(div_icon_04861c1b54b6ecfc6ed656025ba0d624);
+        
+</script>
+</html>
